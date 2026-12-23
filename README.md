@@ -27,6 +27,10 @@ Controller Studio vereinfacht das Einrichten von ESP8266- und ESP32-Controllern 
 Controller-Konfigurationen und Zugangsdaten bleiben lokal. Bitte keine Passwörter, Netzwerkprofile oder Flash-Backups in öffentlichen Issues hochladen.
 
 ### Versionshistorie
+- **V1.21**: Grafischer USB-Assistent mit umschaltbarer Terminalansicht, Firmware-Update-Prüfung beim Programmstart, neues Logo und Rocrail-Wiki-Link.
+- **V1.22**: Automatische ESP-Board-Erkennung mit Board-Empfehlungen, erweiterte Anschluss- und Flash-Hinweise, verbesserte Controllerverwaltung und OTA-Serie.
+- **V1.23**: Erweiterte und deutsch benannte Signal- und Szenariovorlagen, überarbeitete Programmoberfläche und optimierte Firmware-Auswahl.
+- **V1.24**: MLC-Porterweiterungen mit PCA9685 und MCP23017, verbesserte TrixBrix- und Reedkontakt-Anschlussgrafiken, Rocrail-MQTT-Eingabehilfe und erweiterter ESP-Board-Katalog.
 - **V1.25**: ESP8266-Flash-Sicherung und betreute Migration, erweiterte MTC4BT-Lok- und Lichtkonfiguration. Noch keine öffentliche Veröffentlichung in diesem Repository.
 - **V1.26 (geplant)**: Programmupdate-Prüfung über GitHub Releases, verbesserte Anschlussgrafiken und Stromversorgungshinweise.
 
