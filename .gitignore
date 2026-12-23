@@ -1,0 +1,32 @@
+# Local controller and network data — never commit
+network.local.json
+controllers.json
+network_config.h
+network_config.json
+*.local.json
+.env
+.env.*
+*.pem
+*.key
+backups/
+flash_backups/
+flash.bin
+verify.bin
+MattzoBricksStudio/
+
+# Python and PlatformIO generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pio/
+.platformio/
+builds/
+build/
+dist/
+*.log
+
+# Release binaries are uploaded separately to Releases
+*.zip
+*.exe
+*.bin
