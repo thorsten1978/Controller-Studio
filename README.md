@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="controller-studio-logo.png" alt="Controller Studio – MLC und MTC4BT" width="720">
+</p>
+
 # Controller Studio
 
 **Windows-Anwendung für MattzoLayoutController (MLC) und MTC4BT zur Legobahnautomatisierung.**
